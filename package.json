@@ -1,0 +1,16 @@
+{
+  "name": "statesync-web",
+  "version": "1.0.0",
+  "description": "StateSync Web — websites that resume themselves. Cross-device state capture, sync, conflict resolution and workflow restoration. Zero dependencies, free to self-host.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test/sync.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
+

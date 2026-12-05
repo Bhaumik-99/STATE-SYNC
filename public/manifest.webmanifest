@@ -1,0 +1,18 @@
+{
+  "name": "StateSync Web",
+  "short_name": "StateSync",
+  "description": "Websites that resume themselves — cross-device state capture, synchronization, conflict resolution and workflow recovery.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090b10",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+

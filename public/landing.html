@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfcfd">
+  <meta name="description" content="StateSync Web — Websites that resume themselves. Reconstruct your exact working state across devices, offline drops, and browser crashes.">
+  <title>StateSync — Websites that resume themselves</title>
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/landing.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- 1. SITE HEADER -->
+  <header class="site-header" id="top">
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+    <div class="container header-inner">
+      <a class="wordmark" href="/" aria-label="StateSync home">
+        <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5.5 10a7 7 0 0 1 11.7-2.6"/>
+          <path d="M17.5 4.2v3.6h-3.6"/>
+          <path d="M18.5 14a7 7 0 0 1-11.7 2.6"/>
+          <path d="M6.5 19.8v-3.6h3.6"/>
+        </svg>
+        <span class="wordmark-text">StateSync</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#showcase">Showcase</a>
+        <a href="#testimonials">Field notes</a>
+        <a href="#closing">Start</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="nav-action-link" href="/app?tab=join">Join space</a>
+        <a class="btn btn-primary btn-sm" href="/app">Open app</a>
+      </div>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <svg class="ico-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg class="ico-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <nav class="mobile-nav-links" aria-label="Mobile navigation">
+          <a href="#showcase">Showcase</a>
+          <a href="#testimonials">Field notes</a>
+          <a href="#closing">Start</a>
+        </nav>
+        <div class="mobile-nav-actions">
+          <a class="btn btn-secondary btn-full" href="/app?tab=join">Join space</a>
+          <a class="btn btn-primary btn-full" href="/app">Open app</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 2. HERO (No image or numbers; oversized heading, intro, two pill actions, trust caption) -->
+    <section class="band hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <h1 id="hero-title" class="hero-title">
+          Websites that<br>resume themselves.
+        </h1>
+        <p class="hero-intro">
+          Reconstruct your exact working state across devices, offline drops, and browser crashes—not just saved data, but your stage, selection, and unfinished actions.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/app">Launch StateSync</a>
+          <a class="btn btn-secondary" href="/app?as=tablet-demo">Try live handoff</a>
+        </div>
+        <p class="trust-caption">
+          <span class="status-dot status-ok status-live" aria-hidden="true"></span>
+          <span>Free to self-host</span>
+          <span class="caption-sep" aria-hidden="true">·</span>
+          <span>No sign-up required</span>
+          <span class="caption-sep" aria-hidden="true">·</span>
+          <span>Offline &amp; cross-device recovery</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. SHOWCASE (1 full-width project above a 3-project strip; 4 projects with captions; Photos, Full bleed) -->
+    <section class="band showcase" id="showcase" aria-labelledby="showcase-heading">
+      <div class="container section-intro" data-reveal>
+        <p class="eyebrow">Operational continuity in practice</p>
+        <h2 id="showcase-heading" class="section-title">Every interruption becomes a seamless handoff.</h2>
+      </div>
+
+      <!-- Featured full-width project -->
+      <article class="project-lead" data-reveal>
+        <figure class="bleed-frame bleed-lead" data-parallax>
+          <img
+            src="/assets/landing/showcase-hero.jpg"
+            alt="Minimalist daylight workspace with an open laptop and slim tablet side by side on a pale stone desk during a cross-device handoff"
+            width="1600"
+            height="900"
+            decoding="async"
+          >
+        </figure>
+        <div class="container project-caption project-caption-lead">
+          <div class="project-meta">
+            <h3 class="project-title">Laptop-to-Tablet Handoff</h3>
+            <span class="status-pill"><span class="status-dot status-ok" aria-hidden="true"></span>Synced</span>
+          </div>
+          <p class="project-desc">
+            Start structuring a dashboard on Laptop A, lose internet mid-edit, and open Tablet B—StateSync greets you with the exact workflow stage, selected component, and unsaved draft already open.
+          </p>
+        </div>
+      </article>
+
+      <!-- Strip of 3 projects -->
+      <div class="project-strip" role="list">
+        <article class="project-item" role="listitem" data-reveal data-delay="0">
+          <figure class="bleed-frame bleed-strip">
+            <img
+              src="/assets/landing/showcase-offline.jpg"
+              alt="Person working calmly on a laptop beside a sunlit train window while offline"
+              width="1200"
+              height="900"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+          <div class="project-caption">
+            <div class="project-meta">
+              <h3 class="project-title">Offline Field Continuity</h3>
+              <span class="status-pill"><span class="status-dot status-warn" aria-hidden="true"></span>Offline queued</span>
+            </div>
+            <p class="project-desc">
+              Every keystroke, layout move, and scratch calculation persists to local IndexedDB and flushes cleanly the moment connectivity returns.
+            </p>
+          </div>
+        </article>
+
+        <article class="project-item" role="listitem" data-reveal data-delay="1">
+          <figure class="bleed-frame bleed-strip">
+            <img
+              src="/assets/landing/showcase-conflict.jpg"
+              alt="Overhead studio view of a laptop and tablet on a pale concrete desk with an architectural notebook"
+              width="1200"
+              height="900"
+              loading="lazy"
+              decoding="async"
+            >
+          </figure>
+          <div class="project-caption">
+            <div class="project-meta">
+              <h3 class="project-title">Conflict-Free Resolution</h3>
+              <span class="status-pill"><span class="status-dot status-sync" aria-hidden="true"></span>Auto-merged</span>
+            </div>
+            <p class="project-desc">
+              Hybrid logical clocks merge independent field changes automatically and surface concurrent or edit-vs-delete conflicts side by side for review.
+            </p>
+          </div>
+        </article>
+
+        <article class="project-item" role="listitem" data-reveal data-delay="2">
+          <div class="bleed-frame bleed-strip ui-state-stage" role="button" tabindex="0" aria-label="Replay StateSync crash recovery journal animation">
+            <div class="ui-state-card" id="recovery-demo-card">
+              <div class="ui-state-head">
+                <span class="ui-state-eyebrow">Session journal</span>
+                <span class="ui-state-status"><span class="status-dot status-ok status-live" aria-hidden="true"></span>Restored</span>
+              </div>
+              <p class="ui-state-title">Q4 Sales Command Center</p>
+              <dl class="ui-state-rows">
+                <div style="--row-i:0"><dt>Workflow stage</dt><dd>Build · Step 2</dd></div>
+                <div style="--row-i:1"><dt>Open dialog</dt><dd>Add widget · Step 2</dd></div>
+                <div style="--row-i:2"><dt>Selection</dt><dd>Revenue KPI</dd></div>
+                <div style="--row-i:3"><dt>Pending move</dt><dd>Col 4, Row 2</dd></div>
+              </dl>
+              <span class="ui-state-replay" aria-hidden="true">Click to replay recovery</span>
+            </div>
+          </div>
+          <div class="project-caption">
+            <div class="project-meta">
+              <h3 class="project-title">Unfinished Workflow Recovery</h3>
+              <span class="status-pill"><span class="status-dot status-ok" aria-hidden="true"></span>Restored</span>
+            </div>
+            <p class="project-desc">
+              Close the browser or return days later: multi-step wizards, delete confirmations, caret position, and half-finished drags resume intact.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. TESTIMONIALS (One large centred quote with avatars) -->
+    <section class="band testimonials" id="testimonials" aria-labelledby="testimonial-label">
+      <div class="container testimonials-inner" data-reveal>
+        <p id="testimonial-label" class="eyebrow">Field notes</p>
+        <figure class="quote-block">
+          <blockquote class="quote-text" id="quote-text" aria-live="polite">
+            “I lost Wi-Fi midway through a quarterly board layout on my laptop, opened my tablet on the train, and landed inside the exact step-two dialog with my cursor still waiting.”
+          </blockquote>
+          <figcaption class="quote-author">
+            <strong id="quote-name">Sofia Navarro</strong>
+            <span class="caption-sep" aria-hidden="true">·</span>
+            <span id="quote-role">Principal Product Designer, Meridian Labs</span>
+          </figcaption>
+        </figure>
+
+        <div class="avatar-row" role="group" aria-label="Select a testimonial">
+          <button
+            class="avatar-btn is-active"
+            type="button"
+            aria-pressed="true"
+            data-quote-index="0"
+            aria-label="Read quote from Sofia Navarro"
+          >SN</button>
+          <button
+            class="avatar-btn"
+            type="button"
+            aria-pressed="false"
+            data-quote-index="1"
+            aria-label="Read quote from Henrik Lind"
+          >HL</button>
+          <button
+            class="avatar-btn"
+            type="button"
+            aria-pressed="false"
+            data-quote-index="2"
+            aria-label="Read quote from Dev Patel"
+          >DP</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CLOSING (Copy beside an image with intro text; Photos, Full bleed) -->
+    <section class="band closing" id="closing" aria-labelledby="closing-heading">
+      <div class="closing-split">
+        <div class="closing-copy" data-reveal>
+          <div class="closing-copy-inner">
+            <p class="eyebrow">Ready in seconds</p>
+            <h2 id="closing-heading" class="closing-title">Pick up every workflow right where you left it.</h2>
+            <p class="closing-intro">
+              Open a free space in your browser, start editing a dashboard, and hand it off to another device—or cut your network and test crash recovery live with the built-in State X-ray.
+            </p>
+            <div class="closing-actions">
+              <a class="btn btn-primary" href="/app">Launch StateSync</a>
+              <a class="btn btn-secondary" href="/app?tab=join">Join an existing space</a>
+            </div>
+          </div>
+        </div>
+
+        <figure class="closing-media" data-reveal data-parallax>
+          <img
+            src="/assets/landing/closing-studio.jpg"
+            alt="Bright minimalist studio workspace overlooking tall architectural windows with an open laptop on a pale desk"
+            width="1200"
+            height="900"
+            loading="lazy"
+            decoding="async"
+          >
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. FOOTER (Grouped 3 link columns above, full-width brand name, social links + copyright + note below) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links" aria-label="Footer navigation">
+        <div class="footer-col">
+          <h2 class="footer-col-title">Platform</h2>
+          <ul>
+            <li><a href="/app">Launch workspace</a></li>
+            <li><a href="/app?tab=join">Join from another device</a></li>
+            <li><a href="/app?as=tablet-demo">Simulated tablet handoff</a></li>
+            <li><a href="#showcase">Workflow showcase</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-col-title">Capabilities</h2>
+          <ul>
+            <li><a href="#showcase">Continuous state capture</a></li>
+            <li><a href="#showcase">HLC conflict resolution</a></li>
+            <li><a href="#showcase">Offline outbox &amp; SSE sync</a></li>
+            <li><a href="#closing">Device permissions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-col-title">Project</h2>
+          <ul>
+            <li><a href="#testimonials">Field notes</a></li>
+            <li><a href="#closing">Get started</a></li>
+            <li><a href="/api/health">Server health status</a></li>
+            <li><a href="#top">Back to top</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true" data-reveal>StateSync</div>
+
+      <div class="footer-bottom">
+        <div class="footer-social" aria-label="Social links">
+          <a href="#top" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/>
+            </svg>
+            <span>GitHub</span>
+          </a>
+          <a href="#top" aria-label="X">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4l16 16M20 4L4 20"/>
+            </svg>
+            <span>X</span>
+          </a>
+          <a href="#top" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="3"/>
+              <path d="M8 11v5M8 8v.01M12 16v-5m0 2a2 2 0 0 1 4 0v3"/>
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+
+        <p class="footer-legal">
+          <span>© 2026 StateSync Web · MIT License.</span>
+          <span>Free, zero-dependency cross-device state platform. Sample testimonials are illustrative.</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/landing.js" defer></script>
+</body>
+</html>
